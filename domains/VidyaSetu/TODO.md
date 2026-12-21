@@ -12,6 +12,9 @@ Track project updates [here](./Admin/DoNew_VidyaSetu_Tracking.md)
 * Build a strong digital presence
 
 ## **Next Steps**
+
+Not tracked as pending (author, 2026-12-10); kept as the plan.
+
 * The first step to tackle any moonshot is to understand the problem from the persona's point of view and from the world's points of view - both qualitatively and quantitatively.  
    - Come up with 2-3 insights that were not known before and 2-3 things out there in the world that already exist, 
    - Put this into a mindmap. Use Google Drawings, Coggle, Miro, Obsidian, et al.

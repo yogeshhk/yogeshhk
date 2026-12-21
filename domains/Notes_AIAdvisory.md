@@ -36,7 +36,7 @@ GST extra.
 - **Medium:** [medium.com/@yogeshharibhaukulkarni](https://medium.com/@yogeshharibhaukulkarni)  
 - **GitHub:** [github.com/yogeshhk](https://github.com/yogeshhk)  
 - **YouTube:** [YouTube Playlist](https://www.youtube.com/playlist?list=PLaTX75s8-K32lYTWtqASMHgXMLGskDq0x)
-- **Book/Column**: [AI-Rupe (Marathi)](https://www.amazon.in/dp/B0FB37F7Z7)
+- **Book/Column**: [Artificial Intelligence (Marathi, Sakal Prakashan)](https://sakalpublications.com/products/artificial-intelligence)
 - **Social Saturdays:** [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7147062487174070272)
 
 Feel free to reach out via email at: `my firstnamelastname at yahoo dot com`
