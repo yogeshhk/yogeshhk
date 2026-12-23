@@ -23,6 +23,7 @@ I actively engage in personal research and collaborations with academic and indu
 * **Artificial Intelligence** (Marathi, Sakal Prakashan, 2026): [Sakal Publications](https://sakalpublications.com/products/artificial-intelligence) | [Amazon India](https://www.amazon.in/Artificial-Intelligence-AI-Understanding-Technology/dp/8169355877).
 * **Mental Models** (Marathi, Sakal Prakashan, 2026): [Sakal Publications](https://sakalpublications.com/products/mental-models) | [Amazon India](https://www.amazon.in/dp/B0H3BX5BRT) | [Kindle](https://www.amazon.in/dp/B0H49MKT5N).
 * **Frugal AI: Small Is Beautiful** (English, Kindle ebook, 2026): [Amazon.com](https://www.amazon.com/dp/B0HWZPH9N1) | [Amazon India](https://www.amazon.in/dp/B0HWZPH9N1). The open code and measurements are in [`FrugalAI`](https://github.com/yogeshhk/FrugalAI), see [below](#-frugal-ai).
+* **Book pages, errata and updates:** [`books/`](./books/README.md).
 * **All my books:** [Amazon India search](https://www.amazon.in/yogesh-haribhau-kulkarni/s?k=yogesh+haribhau+kulkarni) | [Amazon.com search](https://www.amazon.com/s?k=yogesh+haribhau+kulkarni) | [Amazon author page](https://www.amazon.in/stores/Yogesh-Haribhau-Kulkarni/author/B0HLVTNVTW).
 * **Data Science / AIML course material:** open-sourced AI related teaching material at [`TeachingDataScience`](https://github.com/yogeshhk/TeachingDataScience).
 
