@@ -32,8 +32,8 @@ Useful AI on the hardware people already have: small models, a plain laptop, no 
 problems of rural India. Working apps (offline wiki Q&A, Marathi and Hindi voice-to-form, CPU fine-tuning), measured
 numbers and a reading list, all open source.
 
-![Cover of the book Frugal AI: Small Is Beautiful](images/FrugalAI_kindle_cover.jpg)
-*Image file: images/FrugalAI_kindle_cover.jpg*
+<!-- ![Cover of the book Frugal AI: Small Is Beautiful](images/FrugalAI_kindle_cover.jpg)
+*Image file: images/FrugalAI_kindle_cover.jpg* -->
 
 * **Code and evidence:** [`FrugalAI`](https://github.com/yogeshhk/FrugalAI) (MIT) | [reading list](https://github.com/yogeshhk/FrugalAI/blob/master/docs/awesome.md) | [project ideas](https://github.com/yogeshhk/FrugalAI/blob/master/docs/ideas.md)
 * **Book:** [Amazon.com](https://www.amazon.com/dp/B0HWZPH9N1) | [Amazon India](https://www.amazon.in/dp/B0HWZPH9N1)
@@ -48,7 +48,7 @@ I strongly believe in giving back to society and raising public awareness about 
 * ⚡ **Medium Blogs**  Read or follow my writings [here](https://yogeshharibhaukulkarni.medium.com/)
 * 🎤 **Public Talks**  I speak at various forums and events. Check out my [YouTube playlist](https://www.youtube.com/playlist?list=PLaTX75s8-K31QUTU1h12Tzjuxl5nXjAG7) of talks.
 * 🌉 **VidyaSetu (Knowledge Bridge)** Helping mid-career professionals, homemakers and retirees move into teaching at Indian colleges, with playbooks for professionals, colleges, students and facilitators, at [`domains/VidyaSetu`](./domains/VidyaSetu/).
-* 🌱 **Frugal AI** Book, open code and student internships, at [`FrugalAI`](https://github.com/yogeshhk/FrugalAI) (details [above](#-frugal-ai)).
+
 
 Feel free to reach out via email at: `my firstnamelastname at yahoo dot com`
 
