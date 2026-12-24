@@ -1,17 +1,21 @@
 # Hi <img src="./images/Hi.gif" width="30px"> I'm Yogesh
 
-**AI advisor, trainer and researcher.** I help organizations and individuals navigate AI, teach
-data science, write books in Marathi and English, and do independent
-research on geometric deep learning.
+**AI advisor and teacher, PhD in geometric modelling, author in Marathi and English.** Now exploring quantum computing.
+
+## Start here
+
+* 🌱 **[FrugalAI](https://github.com/yogeshhk/FrugalAI)**: small AI models for Indian languages, on your own laptop.
+* 🎓 **[TeachingDataScience](https://github.com/yogeshhk/TeachingDataScience)**: open slides, cheat sheets and code for AI and data science.
+* 📚 **[Books](./books/README.md)**: AI, game theory and mental models, with quantum computing on the way.
+
+**More projects:** [Sarvadnya](https://github.com/yogeshhk/Sarvadnya) (chatbots over your own data) |
+[MiningResume](https://github.com/yogeshhk/MiningResume) (reading fields from resumes) |
+[MidcurveNN](https://github.com/yogeshhk/MidcurveNN) (neural networks for geometry)
+
+**Work with me:** [advisory](./domains/Notes_AIAdvisory.md) | [training](./domains/Notes_AITraining.md) |
+[recruitment](./domains/Notes_AIRecruitment.md) | [LinkedIn](https://www.linkedin.com/in/yogeshkulkarni/)
 
 ## I am involved in:
-
-### 🤖 AI Advisory Services
-I run an Artificial Intelligence (AI) advisory service in the following modes:
-
-* **Consultancy**: Helping organizations in the evolving AI landscape. 👉 More details (including commercials) [here](./domains/Notes_AIAdvisory.md).
-* **Training**: Helping individuals stay current with AI, ML, NLP, etc.  👉 More details (including commercials) [here](./domains/Notes_AITraining.md).
-* **Recruitment**: Helping organizations in hiring pre-screened candidates with AI skills. 👉 More details (including commercials) [here](./domains/Notes_AIRecruitment.md)
 
 ### 🔬 Research and Collaboration
 I actively engage in personal research and collaborations with academic and industry partners on the topic of **Geometric Deep Learning**: Creating invariant representations for dimensionality reduction, see [MidcurveNN](https://github.com/yogeshhk/MidcurveNN).
@@ -38,6 +42,13 @@ numbers and a reading list, all open source.
 * **Code and evidence:** [`FrugalAI`](https://github.com/yogeshhk/FrugalAI) (MIT) | [reading list](https://github.com/yogeshhk/FrugalAI/blob/master/docs/awesome.md) | [project ideas](https://github.com/yogeshhk/FrugalAI/blob/master/docs/ideas.md)
 * **Book:** [Amazon.com](https://www.amazon.com/dp/B0HWZPH9N1) | [Amazon India](https://www.amazon.in/dp/B0HWZPH9N1)
 * **Student internships:** small AI models for India-Social applications on low-resource hardware.
+
+### 🤖 AI Advisory Services
+I run an Artificial Intelligence (AI) advisory service in the following modes:
+
+* **Consultancy**: Helping organizations in the evolving AI landscape. 👉 More details (including commercials) [here](./domains/Notes_AIAdvisory.md).
+* **Training**: Helping individuals stay current with AI, ML, NLP, etc.  👉 More details (including commercials) [here](./domains/Notes_AITraining.md).
+* **Recruitment**: Helping organizations in hiring pre-screened candidates with AI skills. 👉 More details (including commercials) [here](./domains/Notes_AIRecruitment.md)
 
 ### 🙌 Social Contributions (Pro Bono)
 I strongly believe in giving back to society and raising public awareness about AI through:
