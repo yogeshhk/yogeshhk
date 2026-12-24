@@ -11,6 +11,16 @@ By Yogesh Haribhau Kulkarni. English. In preparation, planned for 2027.
 
 What is true about quantum technology, and what is only hope? The whole field in words and pictures: why it began, the few ideas of quantum physics behind it, and what is being built.
 
+## Why read it
+
+**One book for the whole of quantum technology, before you pick a branch.**
+
+* Computing, communication and sensing, each explained from the same few ideas of quantum physics.
+* Pictures first, with worked numbers where they help.
+* Multiple choice questions and exercises in every subject chapter, with solutions at the back.
+
+For engineering students starting the Minor Degree, teachers planning the course, and professionals who want a sober picture of the field.
+
 ## Status
 
 Under construction. The cover shown is a draft.

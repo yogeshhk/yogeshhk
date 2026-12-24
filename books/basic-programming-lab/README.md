@@ -11,6 +11,16 @@ By Yogesh Haribhau Kulkarni. English. In preparation.
 
 The numerical ideas quantum technologies rest on (matrices, differential equations, eigenvalues, random sampling and fitting), learnt by programming them in Python.
 
+## Why read it
+
+**Learn the numerical methods of quantum technology by running them.**
+
+* From Python basics to differential equations, linear algebra, random sampling and two-level quantum systems.
+* Each method comes with code, a worked result and a note on where it goes wrong.
+* Graded exercises and multiple choice questions with solutions, and short primers on Python, NumPy, Qiskit and QuTiP.
+
+For students and engineers who learn best with a keyboard in front of them.
+
 ## Status
 
 Under construction. The cover shown is a draft.

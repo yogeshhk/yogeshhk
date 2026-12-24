@@ -11,6 +11,16 @@ By Yogesh Haribhau Kulkarni. English. In preparation, planned for 2027.
 
 Game theory for managers and management students, with payoff matrices, game trees and graded exercises, and no heavy mathematics.
 
+## Why read it
+
+**Game theory you can use at Monday's meeting, with pen and paper.**
+
+* One game at a time: the story, the payoff table or tree, and the move it suggests.
+* Checks on how wrong your numbers can be before the advice changes.
+* Graded exercises with short answers, a recap at the end of each part, a glossary and an index.
+
+For management students, managers and founders who negotiate, price, bid or cooperate.
+
 ## Status
 
 Under construction. The cover shown is a draft.

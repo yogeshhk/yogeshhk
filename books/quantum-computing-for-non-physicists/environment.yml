@@ -1,0 +1,12 @@
+name: qcnp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4
+  - scipy=1.17
+  - matplotlib=3.11
+  - pip
+  - pip:
+      - qiskit==2.5.1
+      - qiskit-aer==0.17.2
